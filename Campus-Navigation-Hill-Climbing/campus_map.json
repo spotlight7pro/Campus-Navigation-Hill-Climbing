@@ -1,0 +1,30 @@
+{
+  "_comment": "Illustrative campus map based on the example locations in the project report. Coordinates are metres on a local grid (x east, y north). Replace with your real campus: keep ids unique and every 'distance' >= straight-line distance between its two endpoints.",
+  "nodes": [
+    {"id": "MG",  "name": "Main Gate",      "x": 0,   "y": 0},
+    {"id": "ADM", "name": "Admin Block",    "x": 80,  "y": 60},
+    {"id": "LIB", "name": "Library",        "x": 90,  "y": -40},
+    {"id": "CSE", "name": "CSE Department", "x": 200, "y": 20},
+    {"id": "CAN", "name": "Canteen",        "x": 170, "y": -90},
+    {"id": "AUD", "name": "Auditorium",     "x": 300, "y": -10},
+    {"id": "PKG", "name": "Parking Lot",    "x": 250, "y": -30},
+    {"id": "HOS", "name": "Hostel",         "x": 60,  "y": -150},
+    {"id": "LAB", "name": "Science Lab",    "x": 190, "y": 110},
+    {"id": "SPT", "name": "Sports Ground",  "x": 320, "y": -120}
+  ],
+  "edges": [
+    {"from": "MG",  "to": "ADM", "distance": 105},
+    {"from": "MG",  "to": "LIB", "distance": 100},
+    {"from": "MG",  "to": "HOS", "distance": 165},
+    {"from": "ADM", "to": "CSE", "distance": 135},
+    {"from": "ADM", "to": "LAB", "distance": 125},
+    {"from": "LIB", "to": "CSE", "distance": 130},
+    {"from": "LIB", "to": "CAN", "distance": 100},
+    {"from": "LIB", "to": "PKG", "distance": 220},
+    {"from": "HOS", "to": "CAN", "distance": 130},
+    {"from": "CSE", "to": "AUD", "distance": 110},
+    {"from": "CSE", "to": "LAB", "distance": 92},
+    {"from": "CAN", "to": "SPT", "distance": 155},
+    {"from": "SPT", "to": "AUD", "distance": 115}
+  ]
+}
